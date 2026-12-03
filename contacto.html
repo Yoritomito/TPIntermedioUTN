@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+</head>
+<body>
+    <form action="">
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre"><br>
+        
+        <label for="correo">Correo:</label><br>
+        <input type="email" name="correo" id="correo"><br>
+        
+        <label for="telefono">Telefono:</label><br>
+        <input type="number" id="telefono" name="telefono"><br>
+        
+        <label for="Comentarios">¿Tenés una duda o querés trabajar conmigo? Contactame!</label><br>
+        <textarea name="Comentarios" id="Comentarios" rows="5" cols="40"></textarea><br>+
+
+        <label for="motivo">Motivo de contacto:</label><br>
+        <select name="motivo" id="motivo">
+            <option value="consulta">Consulta</option>
+            <option value="comision">Comision</option>
+            <option value="trabajo">Encargo multiple</option>
+        </select><br>
+        
+        <input type="checkbox" name="letter" id="letter">
+        <label for="letter">Quiero recibir el Newsletter semanal</label><br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpiar">
+    </form>
+</body>
+</html>

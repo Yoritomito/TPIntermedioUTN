@@ -1,0 +1,60 @@
+.menu {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    text-align: center;
+    letter-spacing: 5px;
+}
+
+.titulo {
+    border-style: solid;
+    border-color: rgb(207, 149, 74);
+    background-color: rgb(207, 149, 74);
+    font-family: 'Cinzel Decorative'; font-size: 22px;
+    box-shadow: 10px 10px 150px 12px black;
+
+
+}
+
+.botonera {
+    display: flex;
+    border-style: solid;
+    flex-direction: row;
+    background-color: rgb(144, 123, 37);
+    border: rgb(173, 42, 42);
+    justify-content: space-between;
+    padding: 10px;
+    font-family: 'Cinzel Decorative'; font-size: 15px;
+
+}
+
+.botonera a {
+    margin: 1 2em;
+    padding: 10px; 
+    border: 2px;
+    border-style: solid;
+    border-color: rgb(144, 123, 37);
+    background-color: rgb(227, 168, 16);
+}
+
+
+.cajaDescripcion {
+    border: rgb(23, 23, 160);
+}
+
+.body {
+   background-image: url("/assets/img/siege.png"); 
+   background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+img{
+    width: 100%;
+    max-width: 1300px;
+    height: auto;
+    margin: auto;
+    display: block;
+}
+
+@media (min-width: 360px) {}

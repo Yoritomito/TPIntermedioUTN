@@ -131,7 +131,7 @@ img {
     background-color: #388a7f;
     box-sizing: border-box;
 
-    
+
 }
 
 .formBody {
@@ -162,11 +162,31 @@ img {
     font-weight: bolder;
     transition-duration: 1s;
 }
+
 .formButton:hover {
-  background-color: #c56026;
-  color: white;
-  box-shadow:0 8px 16px 0 rgba(0,0,0,0.6)
+    background-color: #c56026;
+    color: white;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.6)
 }
+
+.galleryContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+
+
+.galleryImage {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    height: auto;
+    width: calc(100%/4);
+    margin: 1em;
+    
+}
+
 
 @media (max-width: 600px) {
     .botonera {
@@ -175,6 +195,14 @@ img {
 
     .cardContainer {
         flex-direction: column;
+    }
+
+    .galleryContainer {
+        flex-direction: column;
+        
+    }
+    .galleryImage{
+        width: 90%;
     }
 
 }

@@ -56,7 +56,7 @@
 }
 
 body {
-    background-image: url("./assets/img/texturaFondo.jpg");
+    background-image: url("../assets/img/texturaFondo.jpg");
     background-repeat: repeat;
     background-attachment: fixed;
     background-size: cover;

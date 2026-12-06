@@ -8,8 +8,8 @@
 
 .titulo {
     border-style: solid;
-    border-color: rgb(207, 149, 74);
-    background-color: rgb(207, 149, 74);
+    border-color: #c94531;
+    background-color: #c94531;
     font-family: 'Cinzel Decorative';
     box-shadow: 10px 10px 150px 12px black;
 
@@ -20,7 +20,7 @@
     display: flex;
     border-style: solid;
     flex-direction: row;
-    background-color: rgb(144, 123, 37);
+    background-color: #c56026;
     border: rgb(173, 42, 42);
     justify-content: space-between;
     padding: 10px;
@@ -46,18 +46,18 @@
     margin-top: 1em;
     border: 5px;
     border-style: solid;
-    border-color: rgb(156, 22, 120);
+    border-color: #2a6f62;
     box-sizing: border-box;
     min-width: 90%;
-    background-color: rgb(61, 32, 52);
+    background-color: #388a7f;
     font-family: 'Cinzel Decorative';
     font-size: 15px;
-    color: aliceblue;
+    color: black;
 }
 
 body {
-    background-image: url("/assets/img/siege.png");
-    background-repeat: no-repeat;
+    background-image: url("/assets/img/texturaFondo2.jpg");
+    background-repeat: repeat;
     background-attachment: fixed;
     background-size: cover;
 }
@@ -67,7 +67,7 @@ img {
     max-width: 1300px;
     height: auto;
     display: block;
-    margin: 0.5em auto; 
+    margin: 0.5em auto;
 }
 
 .cardContainer {
@@ -80,13 +80,13 @@ img {
     padding: 25px;
     border: 5px;
     border-style: solid;
-    border-color: rgb(156, 22, 120);
-    background-color: rgb(61, 32, 52);
+    border-color: #2a6f62;
+    background-color: #388a7f;
     box-sizing: border-box;
 }
 
 .cardHeader {
-    color: aliceblue;
+    color: black;
     justify-content: center;
     text-align: center;
     font-family: 'Cinzel Decorative';
@@ -96,7 +96,7 @@ img {
 }
 
 .cardBody {
-    color: aliceblue;
+    color: black;
     justify-content: center;
     text-align: center;
     font-family: 'Cinzel Decorative';
@@ -108,8 +108,8 @@ img {
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 }
 
-.cardFooter{
-    color: aliceblue;
+.cardFooter {
+    color: black;
     justify-content: center;
     text-align: center;
     font-family: 'Cinzel Decorative';
@@ -117,11 +117,63 @@ img {
     font-weight: bold;
 }
 
+.formContainer {
+    display: flex;
+    margin: auto
+}
+
+.formBox {
+    margin: 1em auto;
+    padding: 20px;
+    border: 5px;
+    border-style: solid;
+    border-color: #2a6f62;
+    background-color: #388a7f;
+    box-sizing: border-box;
+
+    
+}
+
+.formBody {
+    color: black;
+    justify-content: baseline;
+    text-align: left;
+    font-family: 'Cinzel Decorative';
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.formTextarea {
+    max-width: 80%;
+}
+
+.formButton {
+    background-color: rgb(227, 168, 16);
+    border: none;
+    color: rgb(0, 0, 0);
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 1em;
+    font-family: 'Cinzel Decorative';
+    font-weight: bolder;
+    transition-duration: 1s;
+}
+.formButton:hover {
+  background-color: #c56026;
+  color: white;
+  box-shadow:0 8px 16px 0 rgba(0,0,0,0.6)
+}
+
 @media (max-width: 600px) {
-    .botonera{
+    .botonera {
         flex-direction: column;
     }
-    .cardContainer{
+
+    .cardContainer {
         flex-direction: column;
     }
 

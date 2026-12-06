@@ -21,31 +21,39 @@
             <a href="contacto.html">Contacto</a>
         </div>
     </header>
-    <form action="">
-        <label for="nombre">Nombre:</label><br>
-        <input type="text" id="nombre" name="nombre"><br>
 
-        <label for="correo">Correo:</label><br>
-        <input type="email" name="correo" id="correo"><br>
+    <main>
+        <div class="formContainer">
+            <form action="" class="formBox">
+                <div class="formBody">
+                    <label for="nombre">Nombre:</label><br>
+                    <input type="text" id="nombre" name="nombre"><br>
 
-        <label for="telefono">Telefono:</label><br>
-        <input type="number" id="telefono" name="telefono"><br>
+                    <label for="correo">Correo:</label><br>
+                    <input type="email" name="correo" id="correo"><br>
 
-        <label for="Comentarios">¿Tenés una duda o querés trabajar conmigo? Contactame!</label><br>
-        <textarea name="Comentarios" id="Comentarios" rows="5" cols="40"></textarea><br>+
+                    <label for="telefono">Telefono:</label><br>
+                    <input type="number" id="telefono" name="telefono"><br>
 
-        <label for="motivo">Motivo de contacto:</label><br>
-        <select name="motivo" id="motivo">
-            <option value="consulta">Consulta</option>
-            <option value="comision">Comision</option>
-            <option value="trabajo">Encargo multiple</option>
-        </select><br>
+                    <label for="Comentarios">¿Tenés una duda o querés trabajar conmigo? Contactame!</label><br>
+                    <textarea name="Comentarios" id="Comentarios" rows="5" cols="40" class="formTextarea"></textarea><br>+
 
-        <input type="checkbox" name="letter" id="letter">
-        <label for="letter">Quiero recibir el Newsletter semanal</label><br>
-        <input type="submit" value="Enviar">
-        <input type="reset" value="Limpiar">
-    </form>
+                    <label for="motivo">Motivo de contacto:</label><br>
+                    <select name="motivo" id="motivo">
+                        <option value="consulta">Consulta</option>
+                        <option value="comision">Comision</option>
+                        <option value="trabajo">Encargo multiple</option>
+                    </select><br>
+
+                    <input type="checkbox" name="letter" id="letter">
+                    <label for="letter">Quiero recibir el Newsletter semanal</label><br>
+                    <input type="submit" value="Enviar" class="formButton">
+                    <input type="reset" value="Limpiar" class="formButton">
+                </div>
+            </form>
+        </div>
+    </main>
+
 </body>
 
 </html>

@@ -56,6 +56,10 @@ a:link {
     text-decoration: none;
 }
 
+.imgButton {
+    display: contents;
+}
+
 /*Controla que imagen principal se ve, si la normal o la responsive*/
 .imgPrincipal {
     display: block;
@@ -169,7 +173,6 @@ img {
 /*El body del formulario de contacto*/
 .formBody {
     color: black;
-    justify-content: baseline;
     text-align: left;
     font-family: 'Cinzel Decorative';
     font-size: 20px;
@@ -297,4 +300,12 @@ textarea {
         display: block;
     }
 
+    .formBody {
+
+        text-align: center;
+    }
+
+    .formButton {
+        width: 90%;
+    }
 }

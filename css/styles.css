@@ -6,6 +6,7 @@
     text-align: center;
     letter-spacing: 5px;
 }
+
 /*Controla los estilos del titulo en el menu superior*/
 .titulo {
     border-style: solid;
@@ -13,8 +14,7 @@
     background-color: #c94531;
     font-family: 'Cinzel Decorative';
     box-shadow: 10px 10px 150px 12px black;
-
-
+    font-weight: bolder;
 }
 
 /*Controla los estilos de la botonera del menu superior*/
@@ -24,11 +24,10 @@
     flex-direction: row;
     background-color: #c56026;
     border: rgb(173, 42, 42);
-    justify-content: space-between;
+    justify-content: space-around;
     padding: 10px;
     font-family: 'Cinzel Decorative';
     font-size: 15px;
-
 }
 
 /*Controla los estilos de los botones del menu superior*/
@@ -37,9 +36,33 @@
     padding: 10px;
     border: 2px;
     border-style: solid;
-    border-color: rgb(144, 123, 37);
+    border-color: rgb(227, 168, 16);
     background-color: rgb(227, 168, 16);
+    font-weight: bold;
+}
 
+/*Efectos hover de los botones superiores*/
+a:hover {
+    font-size: 150%;
+    background-color: #c94531;
+    border-color: #c94531;
+    color: aliceblue;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.6);
+    transition-duration: 0.5s;
+}
+
+/*Remueve decoracion innecesaria de los links*/
+a:link {
+    text-decoration: none;
+}
+
+/*Controla que imagen principal se ve, si la normal o la responsive*/
+.imgPrincipal {
+    display: block;
+}
+
+.imgResponsive {
+    display: none;
 }
 
 /*Controla los estilos de las cajas descriptivas de cada pagina*/
@@ -78,7 +101,6 @@ img {
 /*Contenedor de las cajas de la seccion de productos*/
 .cardContainer {
     display: flex;
-
 }
 
 /*Las cajas de la seccion de productos*/
@@ -100,7 +122,6 @@ img {
     font-family: 'Cinzel Decorative';
     font-size: 20px;
     font-weight: 900;
-
 }
 
 /*El body de las cajas de la seccion de productos*/
@@ -143,8 +164,6 @@ img {
     border-color: #2a6f62;
     background-color: #388a7f;
     box-sizing: border-box;
-
-
 }
 
 /*El body del formulario de contacto*/
@@ -193,7 +212,6 @@ img {
     justify-content: space-around;
     align-items: center;
     flex-wrap: wrap;
-    
 }
 
 /*Estilos de las imagenes de la galería*/
@@ -202,7 +220,50 @@ img {
     height: auto;
     width: calc(100%/4);
     margin: 1em;
-    
+}
+
+/*Estilos de los elemenots del formulario*/
+input[type=text],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type=email],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type=number],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 12px;
+    box-sizing: content-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f8f8f8;
 }
 
 /*Permite que el sitio sea responsive*/
@@ -211,16 +272,29 @@ img {
         flex-direction: column;
     }
 
+    .botonera a {
+        border-color: #c56026;
+    }
+
     .cardContainer {
         flex-direction: column;
     }
 
     .galleryContainer {
         flex-direction: column;
-        
+
     }
-    .galleryImage{
+
+    .galleryImage {
         width: 90%;
+    }
+
+    .imgPrincipal {
+        display: none;
+    }
+
+    .imgResponsive {
+        display: block;
     }
 
 }

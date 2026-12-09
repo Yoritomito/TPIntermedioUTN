@@ -39,6 +39,7 @@
     border-color: rgb(227, 168, 16);
     background-color: rgb(227, 168, 16);
     font-weight: bold;
+    transition-duration: 0.5s;
 }
 
 /*Efectos hover de los botones superiores*/

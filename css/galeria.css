@@ -1,0 +1,27 @@
+/*El contenedor de la galería*/
+.galleryContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/*Estilos de las imagenes de la galería*/
+.galleryImage {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    height: auto;
+    width: calc(100%/4);
+    margin: 1em;
+}
+
+/*Permite que el sitio sea responsive*/
+@media (max-width: 600px) {
+    .galleryContainer {
+        flex-direction: column;
+    }
+
+    .galleryImage {
+        width: 90%;
+    }
+}

@@ -1,0 +1,57 @@
+/*Contenedor de las cajas de la seccion de productos*/
+.cardContainer {
+    display: flex;
+}
+
+/*Las cajas de la seccion de productos*/
+.cardBox {
+    margin: 10px;
+    padding: 25px;
+    border: 5px;
+    border-style: solid;
+    border-color: #2a6f62;
+    background-color: #388a7f;
+    box-sizing: border-box;
+}
+
+/*El header de las cajas de la seccion de productos*/
+.cardHeader {
+    color: black;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Cinzel Decorative';
+    font-size: 20px;
+    font-weight: 900;
+}
+
+/*El body de las cajas de la seccion de productos*/
+.cardBody {
+    color: black;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Cinzel Decorative';
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/*Las imagenes de las cajas de la seccion de productos*/
+.cardImage {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+/*El footer de las cajas de la seccion de productos*/
+.cardFooter {
+    color: black;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Cinzel Decorative';
+    font-size: 35px;
+    font-weight: bold;
+}
+
+/*Permite que el sitio sea responsive*/
+@media (max-width: 600px) {
+    .cardContainer {
+        flex-direction: column;
+    }
+}
